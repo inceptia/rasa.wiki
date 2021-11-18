@@ -32,6 +32,3 @@ donde _{nombre del modelo}.tar.gz_ **es el modelo generado al finalizar el entre
 
 Este comando creará una carpeta con el nombre _results_ y, dentro de la misma, varios archivos de reportes y resultados.
 En particular, uno de los archivos generados (_confmat.png_) es una imagen de la **matriz de confianza del modelo**.
-
-
-# En relación a:
