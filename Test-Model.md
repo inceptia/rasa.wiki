@@ -5,6 +5,7 @@ Dividir información utilizada para el entrenamiento (_nlu.md_) en dos conjuntos
 * Test set
 
 Para ello, ejecutar el comando
+
 `rasa data split nlu`
 
 Este comando creará una carpeta con el nombre _train_test_split_ y, dentro de la misma, dos archivos
