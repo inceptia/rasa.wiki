@@ -15,7 +15,7 @@ Este comando creará una carpeta con el nombre _train_test_split_ y, dentro de l
 
 # Entrenar Modelo utilizando el Training set
 
-Renombrar el archivo _training_data.md_ como _nlu.md_ y, con el mismo, reemplazar temporalmente el archivo original _nlu.md_ ubicado en la carpeta _data_ (realizar un backup previo del archivo original **fuera de la carpeta _data_**).
+Renombrar el archivo _training_data.md_ como "nlu.md" y, con el mismo, reemplazar temporalmente el archivo original _nlu.md_ ubicado en la carpeta _data_ (realizar un backup previo del archivo original **fuera de la carpeta _data_**).
 
 Una vez hecho el reemplazo, entrenar el modelo utilizando el comando
 
