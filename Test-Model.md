@@ -18,12 +18,14 @@ Este comando creará una carpeta con el nombre _train_test_split_ y, dentro de l
 Renombrar el archivo _training_data.md_ como _nlu.md_ y, con el mismo, reemplazar temporalmente el archivo original _nlu.md_ ubicado en la carpeta _data_ (realizar un backup previo del archivo original **fuera de la carpeta _data_**).
 
 Una vez hecho el reemplazo, entrenar el modelo utilizando el comando
+
 `rasa train --augmentation 0`
 
 
 # Probar el Modelo generado utilizando el Test set
 
 Poceder a probar el modelo utilizando el comando
+
 `rasa test nlu -u train_test_split/test_data.md --model models/{nombre del modelo}.tar.gz`
 
 donde _{nombre del modelo}.tar.gz_ **es el modelo generado al finalizar el entrenamiento utilizando el Training set**.
